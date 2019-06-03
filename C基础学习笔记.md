@@ -1,14 +1,17 @@
-1第一个c语言的hello world
-#include <stdio.h> 
-int main()
-{
-    //引入stdio类库/**/
-    int a;
-    a=10;
-    printf(“%d\n”,a);
-    printf(“hello world \n”);
-    return 0;
-}
+# 1第一个c语言的hello world
+`#include <stdio.h> `
+`int main()`
+`{`
+    `//引入stdio类库/**/`
+    `int a;`
+    `a=10;`
+    `printf(“%d\n”,a);`
+    `printf(“hello world \n”);`
+    `return 0;`
+`}`
+
+
+
 1.1include头文件包含
 如果include包括的头文件在系统目录下，那么就用#include <>,
 如果包含的文件在当前目录下，那么就用 #include “”

@@ -1,14 +1,15 @@
 # 1第一个c语言的hello world
-`#include <stdio.h> `
-`int main()`
-`{`
-    `//引入stdio类库/**/`
-    `int a;`
-    `a=10;`
-    `printf(“%d\n”,a);`
-    `printf(“hello world \n”);`
-    `return 0;`
-`}`
+
+`#include <stdio.h> 
+int main()
+{
+    //引入stdio类库/**/
+    int a;
+    a=10;
+    printf(“%d\n”,a);
+    printf(“hello world \n”);
+    return 0;
+}`
 
 
 
